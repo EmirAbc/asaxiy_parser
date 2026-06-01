@@ -1,0 +1,2474 @@
+{
+    "Книги": {
+        "url": "/ru/product/knigi",
+        "items": {
+            "Asaxiy Books китоблари": {
+                "url": "/ru/product/knigi/asaxiybooks-kitoblari",
+                "items": []
+            },
+            "Художественная литература": {
+                "url": "/ru/product/knigi/badiy-adabiyot",
+                "items": [
+                    {
+                        "name": "Мировая литература",
+                        "url": "/ru/product/knigi/badiy-adabiyot/zhahon-adabiyoti"
+                    },
+                    {
+                        "name": "Узбекская литература",
+                        "url": "/ru/product/knigi/badiy-adabiyot/uzbek-adabiyoti"
+                    }
+                ]
+            },
+            "Психология и саморазвитие": {
+                "url": "/ru/product/knigi/psixologiya",
+                "items": []
+            },
+            "Книги про бизнес": {
+                "url": "/ru/product/knigi/biznes",
+                "items": []
+            },
+            "Детская литература": {
+                "url": "/ru/product/knigi/bolalar-adabiyoti",
+                "items": []
+            },
+            "Религиозная литература": {
+                "url": "/ru/product/knigi/dinij-adabiyot",
+                "items": []
+            },
+            "Книги на русском": {
+                "url": "/ru/product/knigi/na-russkom",
+                "items": []
+            },
+            "Учебная литература": {
+                "url": "/ru/product/knigi/ilm-fan-va-darsliklar",
+                "items": [
+                    {
+                        "name": "Книги про IT",
+                        "url": "/ru/product/knigi/ilm-fan-va-darsliklar/it-sohasiga-oid-kitoblar"
+                    },
+                    {
+                        "name": "Изучение иностранных языков",
+                        "url": "/ru/product/knigi/ilm-fan-va-darsliklar/izuchenie-inostrannyh-yazykov"
+                    },
+                    {
+                        "name": "Книги для абитуриентов",
+                        "url": "/ru/product/knigi/ilm-fan-va-darsliklar/abiturient"
+                    },
+                    {
+                        "name": "Словари и разговорники",
+                        "url": "/ru/product/knigi/ilm-fan-va-darsliklar/lugatlar"
+                    }
+                ]
+            },
+            "TOP-100 книг бестселлеров": {
+                "url": "/ru/product/knigi/bestseller",
+                "items": []
+            },
+            "Сборники бестселлеров": {
+                "url": "/ru/product/knigi/toplam",
+                "items": []
+            },
+            "Детективы и фантастика": {
+                "url": "/ru/product/knigi/detektiv",
+                "items": []
+            },
+            "Политика и экономика": {
+                "url": "/ru/product/knigi/siyosat",
+                "items": []
+            },
+            "Биография": {
+                "url": "/ru/product/knigi/biography",
+                "items": []
+            },
+            "Книжные подарочные наборы": {
+                "url": "/ru/product/knigi/podarochnye-nabory",
+                "items": []
+            },
+            "Турецкая литература": {
+                "url": "/ru/product/knigi/tureckaya-literatura",
+                "items": []
+            },
+            "История": {
+                "url": "/ru/product/knigi/istoriya",
+                "items": []
+            },
+            "Книги на английском": {
+                "url": "/ru/product/knigi/knigi-na-angliyskom",
+                "items": []
+            },
+            "Asaxiy Pro": {
+                "url": "/ru/product/knigi/asaxiy-pro",
+                "items": []
+            },
+            "Книги для коллекционеров": {
+                "url": "/ru/product/knigi/dlya-kollekcionerov",
+                "items": []
+            },
+            "Премьера": {
+                "url": "/ru/product/knigi/premera",
+                "items": []
+            },
+            "Предзаказ": {
+                "url": "/ru/product/knigi/predzakaz",
+                "items": []
+            }
+        }
+    },
+    "Климатическая техника": {
+        "url": "/ru/product/klimaticheskaya-tehnika",
+        "items": {
+            "Обогреватели": {
+                "url": "/ru/product/klimaticheskaya-tehnika/elektroobogrevateli-i-teplovye-zavesy",
+                "items": [
+                    {
+                        "name": "Масляные обогреватели",
+                        "url": "/ru/product/klimaticheskaya-tehnika/elektroobogrevateli-i-teplovye-zavesy/maslyanie-obogrevateli"
+                    },
+                    {
+                        "name": "Конвекторы",
+                        "url": "/ru/product/klimaticheskaya-tehnika/elektroobogrevateli-i-teplovye-zavesy/konvektori"
+                    },
+                    {
+                        "name": "Инфракрасные обогреватели",
+                        "url": "/ru/product/klimaticheskaya-tehnika/elektroobogrevateli-i-teplovye-zavesy/infrakrasnie-obogrevateli"
+                    },
+                    {
+                        "name": "Тепловые пушки",
+                        "url": "/ru/product/klimaticheskaya-tehnika/elektroobogrevateli-i-teplovye-zavesy/teplovie-pushki"
+                    },
+                    {
+                        "name": "Воздушные завесы",
+                        "url": "/ru/product/klimaticheskaya-tehnika/elektroobogrevateli-i-teplovye-zavesy/teplovie-zavesi"
+                    },
+                    {
+                        "name": "Мини обогреватели",
+                        "url": "/ru/product/klimaticheskaya-tehnika/elektroobogrevateli-i-teplovye-zavesy/mini-obogrevateli"
+                    },
+                    {
+                        "name": "+ 2 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Кондиционеры": {
+                "url": "/ru/product/klimaticheskaya-tehnika/kondicionery",
+                "items": []
+            },
+            "Вентиляторы": {
+                "url": "/ru/product/klimaticheskaya-tehnika/ventilyatory",
+                "items": []
+            },
+            "Увлажнители воздуха": {
+                "url": "/ru/product/klimaticheskaya-tehnika/uvlajniteli-vozduha",
+                "items": []
+            },
+            "Воздухоочистители и аксессуары": {
+                "url": "/ru/product/klimaticheskaya-tehnika/vozduhoochistiteli-i-aksessuary",
+                "items": [
+                    {
+                        "name": "Воздухоочистители",
+                        "url": "/ru/product/klimaticheskaya-tehnika/vozduhoochistiteli-i-aksessuary/vozduhoochistiteli"
+                    },
+                    {
+                        "name": "Фильтры",
+                        "url": "/ru/product/klimaticheskaya-tehnika/vozduhoochistiteli-i-aksessuary/filtry"
+                    }
+                ]
+            }
+        }
+    },
+    "Телефоны и гаджеты": {
+        "url": "/ru/product/telefony-i-gadzhety",
+        "items": {
+            "Телефоны": {
+                "url": "/ru/product/telefony-i-gadzhety/telefony",
+                "items": [
+                    {
+                        "name": "Смартфоны",
+                        "url": "/ru/product/telefony-i-gadzhety/telefony/smartfony"
+                    },
+                    {
+                        "name": "Кнопочные телефоны",
+                        "url": "/ru/product/telefony-i-gadzhety/telefony/knopochnye-telefony"
+                    },
+                    {
+                        "name": "Стационарные телефоны",
+                        "url": "/ru/product/telefony-i-gadzhety/telefony/stacionarnye-telefony"
+                    }
+                ]
+            },
+            "Смарт-часы и браслеты": {
+                "url": "/ru/product/telefony-i-gadzhety/umnye-chasy-i-braslety",
+                "items": [
+                    {
+                        "name": "Смарт-часы",
+                        "url": "/ru/product/telefony-i-gadzhety/umnye-chasy-i-braslety/umniye-chasi"
+                    },
+                    {
+                        "name": "Фитнес-браслеты",
+                        "url": "/ru/product/telefony-i-gadzhety/umnye-chasy-i-braslety/fitnes-brasleti"
+                    },
+                    {
+                        "name": "Аксессуары для смарт часов и фитнес браслетов",
+                        "url": "/ru/product/telefony-i-gadzhety/umnye-chasy-i-braslety/aksessuar-smart-braslet-watch-band"
+                    },
+                    {
+                        "name": "Детские смарт-часы",
+                        "url": "/ru/product/telefony-i-gadzhety/umnye-chasy-i-braslety/detskie-smart-chasy"
+                    }
+                ]
+            },
+            "Аксессуары для смартфонов": {
+                "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile",
+                "items": [
+                    {
+                        "name": "Защитные стекла на телефон",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/zashitnye-stekla-dlya-smartfonov"
+                    },
+                    {
+                        "name": "Чехлы для телефонов",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/chehly-dlya-telefonov"
+                    },
+                    {
+                        "name": "Power bank (внешние аккумуляторы)",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/vneshnij-akkumulyator-power-bank"
+                    },
+                    {
+                        "name": "Зарядные устройства",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/setevye-zaryadnye-ustrojstva"
+                    },
+                    {
+                        "name": "Кабели, адаптеры",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/kabeli-perehodniki"
+                    },
+                    {
+                        "name": "Беспроводные зарядные устройства",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/besprovodnye-zaryadnye-ustrojstva"
+                    },
+                    {
+                        "name": "Автомобильные держатели для телефона",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/avtomobilniye-derjateli"
+                    },
+                    {
+                        "name": "Подставки для телефонов",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/podstavki-dlya-smartfonov-i-planshetov"
+                    },
+                    {
+                        "name": "Карты памяти и флешки",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/fleshki"
+                    },
+                    {
+                        "name": "Картхолдеры",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/kartholdery"
+                    },
+                    {
+                        "name": "Принтеры для смартфонов",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/printery-dlya-smartfonov"
+                    },
+                    {
+                        "name": "Стабилизаторы для телефона",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/stabilizatory"
+                    },
+                    {
+                        "name": "Штативы для кольцевых ламп и телефонов",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/shtativy-dlya-kolcevyh-lamp-i-telefonov"
+                    },
+                    {
+                        "name": "SIM-карты",
+                        "url": "/ru/product/telefony-i-gadzhety/aksessuary-mobile/sim-karta"
+                    },
+                    {
+                        "name": "+ 10 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Наушники и аудиотехника": {
+                "url": "/ru/product/telefony-i-gadzhety/naushniki-i-auditexniki",
+                "items": [
+                    {
+                        "name": "Беспроводные наушники",
+                        "url": "/ru/product/telefony-i-gadzhety/naushniki-i-auditexniki/besprovodniye-naushniki"
+                    },
+                    {
+                        "name": "Проводные наушники",
+                        "url": "/ru/product/telefony-i-gadzhety/naushniki-i-auditexniki/naushniki"
+                    },
+                    {
+                        "name": "Bluetooth гарнитуры",
+                        "url": "/ru/product/telefony-i-gadzhety/naushniki-i-auditexniki/bluetooth-garnitury"
+                    },
+                    {
+                        "name": "Портативные колонки",
+                        "url": "/ru/product/telefony-i-gadzhety/naushniki-i-auditexniki/portativnaya-akustika"
+                    },
+                    {
+                        "name": "Микрофоны",
+                        "url": "/ru/product/telefony-i-gadzhety/naushniki-i-auditexniki/mikrofon"
+                    },
+                    {
+                        "name": "Диктофоны",
+                        "url": "/ru/product/telefony-i-gadzhety/naushniki-i-auditexniki/diktofony"
+                    },
+                    {
+                        "name": "Умные колонки",
+                        "url": "/ru/product/telefony-i-gadzhety/naushniki-i-auditexniki/umnye-kolonki"
+                    },
+                    {
+                        "name": "+ 3 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Электронные книги": {
+                "url": "/ru/product/telefony-i-gadzhety/elektronnie-knigi",
+                "items": []
+            },
+            "VR-очки": {
+                "url": "/ru/product/telefony-i-gadzhety/ochki-virtualnoy-realnosti",
+                "items": []
+            },
+            "Умные очки": {
+                "url": "/ru/product/telefony-i-gadzhety/umnye-ochki",
+                "items": []
+            },
+            "Планшеты и аксессуары": {
+                "url": "/ru/product/telefony-i-gadzhety/planshety-i-aksessuary",
+                "items": [
+                    {
+                        "name": "Чехлы для планшетов",
+                        "url": "/ru/product/telefony-i-gadzhety/planshety-i-aksessuary/chexol-planshet"
+                    },
+                    {
+                        "name": "Графические планшеты",
+                        "url": "/ru/product/telefony-i-gadzhety/planshety-i-aksessuary/graficheskie-planshety"
+                    },
+                    {
+                        "name": "Аксессуары для планшетов",
+                        "url": "/ru/product/telefony-i-gadzhety/planshety-i-aksessuary/aksessuary-dlya-planshetov"
+                    },
+                    {
+                        "name": "Планшеты",
+                        "url": "/ru/product/telefony-i-gadzhety/planshety-i-aksessuary/planshety"
+                    }
+                ]
+            }
+        }
+    },
+    "Компьютерная техника": {
+        "url": "/ru/product/kompyutery-i-orgtehnika",
+        "items": {
+            "Ноутбуки и аксессуары": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/noutbuki",
+                "items": [
+                    {
+                        "name": "Ноутбуки",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/noutbuki/noutbuki-2"
+                    },
+                    {
+                        "name": "Сумки для ноутбуков",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/noutbuki/sumki-dlya-noutbukov"
+                    },
+                    {
+                        "name": "Зарядное для ноутбука",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/noutbuki/zaryadnie-ustroystva-dlya-noutbuka"
+                    },
+                    {
+                        "name": "Подставки для ноутбуков",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/noutbuki/podstavki-dlya-noutbukov"
+                    },
+                    {
+                        "name": "Кабели, переходники, адаптеры",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/noutbuki/kabeli-udliniteli-adaptery"
+                    },
+                    {
+                        "name": "Док-станции",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/noutbuki/dok-stancii"
+                    },
+                    {
+                        "name": "+ 2 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Носители информации": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/nositeli-informacii",
+                "items": [
+                    {
+                        "name": "Карты памяти",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/nositeli-informacii/karty-pamyati"
+                    },
+                    {
+                        "name": "Жесткие диски",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/nositeli-informacii/zhestkie-diski-ssd-i-setevye-nakopiteli"
+                    },
+                    {
+                        "name": "Флешки USB",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/nositeli-informacii/usb-fleshki"
+                    }
+                ]
+            },
+            "Мониторы": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/monitory",
+                "items": []
+            },
+            "Модемы, роутеры и сетевое оборудование": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/modemy-routery-i-setevoe-oborudovanie",
+                "items": [
+                    {
+                        "name": "Сетевое оборудование",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/modemy-routery-i-setevoe-oborudovanie/setevoe-oborudovanie"
+                    },
+                    {
+                        "name": "Wi-Fi роутеры (Оптика)",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/modemy-routery-i-setevoe-oborudovanie/wifi-routery-dlya-optovolokonnyh-setej"
+                    },
+                    {
+                        "name": "3G/4G модемы",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/modemy-routery-i-setevoe-oborudovanie/oborudovanie-3g-4g"
+                    },
+                    {
+                        "name": "WiFi адаптеры",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/modemy-routery-i-setevoe-oborudovanie/adaptery-wi-fi"
+                    },
+                    {
+                        "name": "Усилители WiFi",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/modemy-routery-i-setevoe-oborudovanie/usiliteli-signala"
+                    },
+                    {
+                        "name": "Сетевые коммутаторы",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/modemy-routery-i-setevoe-oborudovanie/setevye-kommutatory"
+                    },
+                    {
+                        "name": "+ 2 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Компьютеры (ПК)": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-monobloki",
+                "items": [
+                    {
+                        "name": "Настольные компьютеры",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-monobloki/nastolnye-kompyutery"
+                    },
+                    {
+                        "name": "Моноблоки",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-monobloki/monobloki"
+                    }
+                ]
+            },
+            "Комплектующие": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-komplektyushiye",
+                "items": [
+                    {
+                        "name": "Видеокарты",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-komplektyushiye/videokarty"
+                    },
+                    {
+                        "name": "Оперативная память (DDR)",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-komplektyushiye/operativnaya-pamyat"
+                    },
+                    {
+                        "name": "Источники бесперебойного питания",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-komplektyushiye/istochniki-bespereboynogo-pitaniya"
+                    },
+                    {
+                        "name": "Блоки питания",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-komplektyushiye/bloki-pitaniya"
+                    },
+                    {
+                        "name": "Веб-камеры",
+                        "url": "/ru/product/web-cameras"
+                    },
+                    {
+                        "name": "Материнские платы",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-komplektyushiye/materinskie-plati"
+                    },
+                    {
+                        "name": "Процессоры",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-komplektyushiye/protsessori"
+                    },
+                    {
+                        "name": "Компьютерные корпуса",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-komplektyushiye/kompyuternie-korpusa"
+                    },
+                    {
+                        "name": "Охлаждение для компьютера",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/kompyuteri-i-komplektyushiye/korpusnie-kuleri"
+                    },
+                    {
+                        "name": "+ 5 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Офисная техника": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika",
+                "items": [
+                    {
+                        "name": "Принтеры",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika/printery"
+                    },
+                    {
+                        "name": "Сканеры",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika/skanery"
+                    },
+                    {
+                        "name": "Счетчики банкнот (купюр)",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika/schetchiki-banknot-kupyur"
+                    },
+                    {
+                        "name": "Проекторы",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika/proektory"
+                    },
+                    {
+                        "name": "Экраны и стенды",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika/ekrany-i-stendy"
+                    },
+                    {
+                        "name": "Портативные принтеры",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika/portativnie-printeri"
+                    },
+                    {
+                        "name": "Расходные материалы для оргтехники",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika/rashodnye-materialy-dlya-orgtehniki"
+                    },
+                    {
+                        "name": "Резаки для бумаги",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika/rezaki-dlya-bumagi"
+                    },
+                    {
+                        "name": "Брошюровальные машины",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika/broshyurovalnye-mashiny"
+                    },
+                    {
+                        "name": "Средства по уходу за оргтехникой",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/ofisnaya-tehnika/sredstva-po-uhodu-za-orgtehnikoy"
+                    },
+                    {
+                        "name": "+ 6 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Товары для геймеров": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/dlya-gejmerov",
+                "items": [
+                    {
+                        "name": "Игровые приставки",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/dlya-gejmerov/igrovie-konsoli"
+                    },
+                    {
+                        "name": "Держатели для кабелей",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/dlya-gejmerov/derjateli"
+                    },
+                    {
+                        "name": "Игровые кулеры для смартфонов",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/dlya-gejmerov/igrovye-kulery-dlya-smartfonov"
+                    },
+                    {
+                        "name": "Игровые гаджеты",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/dlya-gejmerov/igrovye-gadzhety"
+                    },
+                    {
+                        "name": "Геймпады и джойстики",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/dlya-gejmerov/geympadi-i-djoystiki"
+                    },
+                    {
+                        "name": "+ 1 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Камеры": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/kamery",
+                "items": []
+            },
+            "Компьютерная акустика": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/kompyuternaya-akustika",
+                "items": []
+            },
+            "Аксессуары для компьютера": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/aksessuary-kompyutera",
+                "items": [
+                    {
+                        "name": "Сетевые фильтры",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/aksessuary-kompyutera/pitanie"
+                    },
+                    {
+                        "name": "Клавиатуры и мыши",
+                        "url": "/ru/product/kompyutery-i-orgtehnika/aksessuary-kompyutera/klaviatury-i-myshi"
+                    }
+                ]
+            },
+            "Оптические кабели и соеденители": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/opticheskie-kabeli",
+                "items": []
+            },
+            "Кронштейны для мониторов": {
+                "url": "/ru/product/kompyutery-i-orgtehnika/kronshteiny-dlya-monitorov",
+                "items": []
+            }
+        }
+    },
+    "Бытовая техника": {
+        "url": "/ru/product/bytovaya-tehnika",
+        "items": {
+            "Крупная техника для кухни": {
+                "url": "/ru/product/bytovaya-tehnika/krupnaya-tehnika-dlya-kuhni",
+                "items": [
+                    {
+                        "name": "Холодильники",
+                        "url": "/ru/product/bytovaya-tehnika/krupnaya-tehnika-dlya-kuhni/holodilniki"
+                    },
+                    {
+                        "name": "Кухонные плиты",
+                        "url": "/ru/product/bytovaya-tehnika/krupnaya-tehnika-dlya-kuhni/gazovye-plity"
+                    },
+                    {
+                        "name": "Морозильники",
+                        "url": "/ru/product/bytovaya-tehnika/krupnaya-tehnika-dlya-kuhni/morozilniki"
+                    },
+                    {
+                        "name": "Посудомоечные машины",
+                        "url": "/ru/product/bytovaya-tehnika/krupnaya-tehnika-dlya-kuhni/posudomoechnye-mashiny"
+                    },
+                    {
+                        "name": "Вытяжки",
+                        "url": "/ru/product/bytovaya-tehnika/krupnaya-tehnika-dlya-kuhni/vytyazhki"
+                    },
+                    {
+                        "name": "Кулеры для воды",
+                        "url": "/ru/product/bytovaya-tehnika/krupnaya-tehnika-dlya-kuhni/kulery-dlya-vody"
+                    },
+                    {
+                        "name": "+ 2 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Техника для дома": {
+                "url": "/ru/product/bytovaya-tehnika/tehnika-dlya-doma-2",
+                "items": [
+                    {
+                        "name": "Пылесосы",
+                        "url": "/ru/product/bytovaya-tehnika/tehnika-dlya-doma-2/pylesosy"
+                    },
+                    {
+                        "name": "Стиральные и сушильные машины",
+                        "url": "/ru/product/bytovaya-tehnika/tehnika-dlya-doma-2/stiralnye-mashiny"
+                    },
+                    {
+                        "name": "Утюги и аксессуары",
+                        "url": "/ru/product/bytovaya-tehnika/tehnika-dlya-doma-2/utyugi"
+                    },
+                    {
+                        "name": "Швейные машины",
+                        "url": "/ru/product/bytovaya-tehnika/tehnika-dlya-doma-2/shvejnye-mashiny-i-oborudovanie"
+                    },
+                    {
+                        "name": "Пароочистители",
+                        "url": "/ru/product/bytovaya-tehnika/tehnika-dlya-doma-2/paroochistitel"
+                    },
+                    {
+                        "name": "Роботы-мойщики окон",
+                        "url": "/ru/product/bytovaya-tehnika/tehnika-dlya-doma-2/roboty-moyshchiki-okon"
+                    },
+                    {
+                        "name": "Сантехника, отопление и газоснабжение",
+                        "url": "/ru/product/bytovaya-tehnika/tehnika-dlya-doma-2/santehnika-otoplenie-i-gazosnabjenie"
+                    },
+                    {
+                        "name": "Панельные радиаторы",
+                        "url": "/ru/product/bytovaya-tehnika/tehnika-dlya-doma-2/panelnye-radiatory"
+                    },
+                    {
+                        "name": "+ 4 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Техника для кухни": {
+                "url": "/ru/product/bytovaya-tehnika/kuhnya",
+                "items": [
+                    {
+                        "name": "Мультиварки",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/multivarki"
+                    },
+                    {
+                        "name": "Микроволновые и духовые печи",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/mikrovolnovye-i-duhovye-pechi"
+                    },
+                    {
+                        "name": "Мясорубки",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/myasorubki"
+                    },
+                    {
+                        "name": "Кухонные машины и комбайны",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/kuhonnye-mashiny-i-kombajny"
+                    },
+                    {
+                        "name": "Электрочайники",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/chajniki-i-termopoty"
+                    },
+                    {
+                        "name": "Хлебопечки",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/hlebopechki"
+                    },
+                    {
+                        "name": "Соковыжималки",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/sokovyzhimalki"
+                    },
+                    {
+                        "name": "Вафельницы",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/tostery-sendvichnicy-vafelnicy"
+                    },
+                    {
+                        "name": "Кофемашины",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/kofevarki-i-kofemolki"
+                    },
+                    {
+                        "name": "Встраиваемая техника",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/vstraivaemaya-tehnika"
+                    },
+                    {
+                        "name": "Пароварки",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/parovarki"
+                    },
+                    {
+                        "name": "Грили",
+                        "url": "/ru/product/grili-frityurnicy-shashlychnicy"
+                    },
+                    {
+                        "name": "Блендеры и Миксеры",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/blendery-i-miksery"
+                    },
+                    {
+                        "name": "Сушилки для фруктов и овощей",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/elektrosushilki-dlya-ovoshey-fruktov"
+                    },
+                    {
+                        "name": "Яйцеварки",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/yaicevarki"
+                    },
+                    {
+                        "name": "Фритюрницы",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/frityurnicy"
+                    },
+                    {
+                        "name": "Шашлычницы",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/shashlychnicy"
+                    },
+                    {
+                        "name": "Тостеры",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/tostery"
+                    },
+                    {
+                        "name": "Кофемолки",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/kofemolki"
+                    },
+                    {
+                        "name": "Сэндвичницы",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/sendvichnicy"
+                    },
+                    {
+                        "name": "Аэрогрили и мультипечи",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/aerogrili"
+                    },
+                    {
+                        "name": "Кухонные весы",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/kuhonnye-vesy-2"
+                    },
+                    {
+                        "name": "Настольные плиты",
+                        "url": "/ru/product/bytovaya-tehnika/kuhnya/nastolnye-plity"
+                    },
+                    {
+                        "name": "+ 19 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            }
+        }
+    },
+    "Телевизоры, видео и аудио": {
+        "url": "/ru/product/televizory-video-i-audio",
+        "items": {
+            "Телевизоры": {
+                "url": "/ru/product/televizory-video-i-audio/televizory",
+                "items": []
+            },
+            "Приставки Smart TV": {
+                "url": "/ru/product/televizory-video-i-audio/pristavki-smart-tv",
+                "items": []
+            },
+            "Домашние кинотеатры и аудиосистемы": {
+                "url": "/ru/product/televizory-video-i-audio/domashnij-kinoteatr",
+                "items": []
+            },
+            "Кронштейны": {
+                "url": "/ru/product/televizory-video-i-audio/kronshtejny",
+                "items": []
+            },
+            "Пульты ДУ": {
+                "url": "/ru/product/televizory-video-i-audio/pulty-du",
+                "items": []
+            },
+            "ТВ кабели и переходники": {
+                "url": "/ru/product/televizory-video-i-audio/kabeli-perexodniki-tv",
+                "items": []
+            },
+            "Цифровое телевидение": {
+                "url": "/ru/product/televizory-video-i-audio/cifrovoe-televidenie",
+                "items": []
+            }
+        }
+    },
+    "Игрушки, подарки и аксессуары": {
+        "url": "/ru/product/suvi",
+        "items": {
+            "Зонты": {
+                "url": "/ru/product/suvi/zonty",
+                "items": []
+            },
+            "Идеи подарков для мусульман": {
+                "url": "/ru/product/suvi/musulmankiye",
+                "items": []
+            },
+            "Коллекционные игрушки": {
+                "url": "/ru/product/suvi/kollektsionnie-igrushki",
+                "items": []
+            },
+            "Творчество": {
+                "url": "/ru/product/suvi/tvorchestvo",
+                "items": [
+                    {
+                        "name": "Картины по номерам",
+                        "url": "/ru/product/suvi/tvorchestvo/kartini-po-nomeram"
+                    }
+                ]
+            },
+            "Подарочные книги": {
+                "url": "/ru/product/suvi/knigi-2",
+                "items": []
+            },
+            "Подарочные боксы": {
+                "url": "/ru/product/suvi/sladkie-boksy",
+                "items": []
+            },
+            "Подарочные пакеты": {
+                "url": "/ru/product/suvi/podarochnye-pakety",
+                "items": []
+            },
+            "Подарочные сертификаты, ваучеры, купоны": {
+                "url": "/ru/product/suvi/podarochnye-sertifikaty-vauchery-kupony",
+                "items": []
+            },
+            "Вкусные подарки": {
+                "url": "/ru/product/suvi/vkusnye-podarki",
+                "items": [
+                    {
+                        "name": "Сухофрукты",
+                        "url": "/ru/product/suvi/vkusnye-podarki/suhofrukty"
+                    },
+                    {
+                        "name": "Сладости",
+                        "url": "/ru/product/suvi/vkusnye-podarki/sladosti"
+                    },
+                    {
+                        "name": "Декор",
+                        "url": "/ru/product/suvi/vkusnye-podarki/dekor"
+                    },
+                    {
+                        "name": "Сладкие наборы",
+                        "url": "/ru/product/suvi/vkusnye-podarki/sladkie-nabory-2"
+                    },
+                    {
+                        "name": "Конфеты",
+                        "url": "/ru/product/suvi/vkusnye-podarki/konfety"
+                    },
+                    {
+                        "name": "+ 1 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            }
+        }
+    },
+    "Детские товары": {
+        "url": "/ru/product/detskiye-tovari",
+        "items": {
+            "Игры и игрушки": {
+                "url": "/ru/product/detskiye-tovari/igry-i-igrushki",
+                "items": [
+                    {
+                        "name": "Игрушки",
+                        "url": "/ru/product/detskiye-tovari/igry-i-igrushki/igrushki"
+                    },
+                    {
+                        "name": "Мягкие игрушки",
+                        "url": "/ru/product/detskiye-tovari/igry-i-igrushki/myagkie-igrushki"
+                    }
+                ]
+            },
+            "Развитие детей": {
+                "url": "/ru/product/detskiye-tovari/razvivayushchie-igrushki-dlya-detey",
+                "items": [
+                    {
+                        "name": "Конструкторы",
+                        "url": "/ru/product/detskiye-tovari/razvivayushchie-igrushki-dlya-detey/konstruktory"
+                    },
+                    {
+                        "name": "Пазлы",
+                        "url": "/ru/product/detskiye-tovari/razvivayushchie-igrushki-dlya-detey/pazly"
+                    }
+                ]
+            },
+            "Уход за ребёнком": {
+                "url": "/ru/product/detskiye-tovari/uhod-za-rebyonkom",
+                "items": [
+                    {
+                        "name": "Стульчики для кормления",
+                        "url": "/ru/product/detskiye-tovari/uhod-za-rebyonkom/stulchiki-dlya-kormleniya"
+                    },
+                    {
+                        "name": "Детские ванны",
+                        "url": "/ru/product/detskiye-tovari/uhod-za-rebyonkom/detskie-vanny"
+                    }
+                ]
+            }
+        }
+    },
+    "Красота и здоровье": {
+        "url": "/ru/product/krasota-i-zdorove",
+        "items": {
+            "Средства по уходу за лицом": {
+                "url": "/ru/product/krasota-i-zdorove/uhod-za-licom",
+                "items": [
+                    {
+                        "name": "Маски для лица",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-licom/maski"
+                    },
+                    {
+                        "name": "Очищение",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-licom/ochishchenie"
+                    },
+                    {
+                        "name": "Питание и увлажнение",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-licom/pitanie-i-uvlazhnenie"
+                    },
+                    {
+                        "name": "Омолаживание",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-licom/omolazhivanie"
+                    },
+                    {
+                        "name": "Акне",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-licom/akne"
+                    },
+                    {
+                        "name": "Вокруг глаз",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-licom/vokrug-glaz"
+                    },
+                    {
+                        "name": "Мицеллярная очищающая вода",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-licom/micellyarnaya-ochishchayushchaya-voda"
+                    },
+                    {
+                        "name": "Зубные пасты",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-licom/zubnye-pasty"
+                    },
+                    {
+                        "name": "+ 4 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Уход за волосами": {
+                "url": "/ru/product/krasota-i-zdorove/uhod-za-volosami",
+                "items": [
+                    {
+                        "name": "Шампунь",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-volosami/shampun"
+                    },
+                    {
+                        "name": "Кондиционер для волос",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-volosami/kondicioner-dlya-volos"
+                    },
+                    {
+                        "name": "Хна",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-volosami/hna"
+                    },
+                    {
+                        "name": "Загуститель волос",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-volosami/zagustitel-volos"
+                    }
+                ]
+            },
+            "Уход за телом": {
+                "url": "/ru/product/krasota-i-zdorove/uhod-za-telom-2",
+                "items": [
+                    {
+                        "name": "Увлажнение",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-telom-2/uvlazhnenie"
+                    },
+                    {
+                        "name": "Защита от солнца",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-telom-2/zashchita-ot-solnca"
+                    },
+                    {
+                        "name": "Антиперспиранты и дезодоранты",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-telom-2/antiperspiranty-i-dezodoranty"
+                    },
+                    {
+                        "name": "Парфюмерное мыло",
+                        "url": "/ru/product/krasota-i-zdorove/uhod-za-telom-2/parfyumernoe-mylo"
+                    }
+                ]
+            },
+            "Макияж": {
+                "url": "/ru/product/krasota-i-zdorove/makiyazh",
+                "items": [
+                    {
+                        "name": "Для лица",
+                        "url": "/ru/product/krasota-i-zdorove/makiyazh/dlya-lica"
+                    },
+                    {
+                        "name": "Глаза",
+                        "url": "/ru/product/krasota-i-zdorove/makiyazh/glaza"
+                    },
+                    {
+                        "name": "Губы",
+                        "url": "/ru/product/krasota-i-zdorove/makiyazh/guby"
+                    },
+                    {
+                        "name": "Брови",
+                        "url": "/ru/product/krasota-i-zdorove/makiyazh/brovi"
+                    }
+                ]
+            },
+            "Парфюмерия": {
+                "url": "/ru/product/krasota-i-zdorove/parfyumeriya",
+                "items": [
+                    {
+                        "name": "Духи",
+                        "url": "/ru/product/krasota-i-zdorove/parfyumeriya/duhi"
+                    }
+                ]
+            },
+            "Наборы": {
+                "url": "/ru/product/krasota-i-zdorove/nabory-2",
+                "items": []
+            },
+            "Аптека": {
+                "url": "/ru/product/krasota-i-zdorove/apteka",
+                "items": []
+            },
+            "Предметы личной гигиены": {
+                "url": "/ru/product/krasota-i-zdorove/predmety-lichnoy-gigieny",
+                "items": []
+            },
+            "Ювелирные украшения": {
+                "url": "/ru/product/krasota-i-zdorove/ukrasheniya",
+                "items": []
+            },
+            "БАДы": {
+                "url": "/ru/product/krasota-i-zdorove/bady",
+                "items": []
+            },
+            "Медицинские изделия и расходные материалы": {
+                "url": "/ru/product/krasota-i-zdorove/gigienicheskietovari",
+                "items": [
+                    {
+                        "name": "Термометры",
+                        "url": "/ru/product/krasota-i-zdorove/gigienicheskietovari/termometry"
+                    }
+                ]
+            },
+            "Техника для красоты и здоровья": {
+                "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove",
+                "items": [
+                    {
+                        "name": "Фены",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/feny-i-vypryamiteli-dlya-volos"
+                    },
+                    {
+                        "name": "Утюжки и плойки для волос",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/vypryamiteli-dlya-volos"
+                    },
+                    {
+                        "name": "Эпиляторы",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/elektrobritvy-epilyatory-trimmery"
+                    },
+                    {
+                        "name": "Эпиляторы и электробритвы",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/epilyatory"
+                    },
+                    {
+                        "name": "Электробритвы",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/elektrobritvy"
+                    },
+                    {
+                        "name": "Машинки для стрижки",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/mashinki-dlya-strizhki-i-trimmery"
+                    },
+                    {
+                        "name": "Триммеры",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/trimmery"
+                    },
+                    {
+                        "name": "Электрические зубные щетки",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/elektricheskie-zubnye-shchetki"
+                    },
+                    {
+                        "name": "Ирригаторы",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/irrigatory"
+                    },
+                    {
+                        "name": "Массажёры",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/massazhery"
+                    },
+                    {
+                        "name": "Напольные весы",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/napolnye-vesy-2"
+                    },
+                    {
+                        "name": "Косметические  приборы",
+                        "url": "/ru/product/krasota-i-zdorove/texniki-dlya-krasota-i-zdorove/kosmeticheskie-pribory"
+                    },
+                    {
+                        "name": "+ 8 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Защитные очки": {
+                "url": "/ru/product/krasota-i-zdorove/zashitnie-ochki",
+                "items": []
+            }
+        }
+    },
+    "Спорт, туризм и отдых": {
+        "url": "/ru/product/sport-i-otdyh",
+        "items": {
+            "Спорт товары": {
+                "url": "/ru/product/sport-i-otdyh/sport-tovary",
+                "items": [
+                    {
+                        "name": "Велотренажеры",
+                        "url": "/ru/product/sport-i-otdyh/sport-tovary/velotrenojori"
+                    },
+                    {
+                        "name": "Беговые дорожки",
+                        "url": "/ru/product/sport-i-otdyh/sport-tovary/begovie-dorojki"
+                    },
+                    {
+                        "name": "Комплексные тренажёры",
+                        "url": "/ru/product/sport-i-otdyh/sport-tovary/kompleksnie-trenajori"
+                    },
+                    {
+                        "name": "Эллиптические тренажеры",
+                        "url": "/ru/product/sport-i-otdyh/sport-tovary/ellipticheskie-trenajori"
+                    },
+                    {
+                        "name": "Фитнес аксессуары",
+                        "url": "/ru/product/sport-i-otdyh/sport-tovary/fitnes-aksessuary"
+                    },
+                    {
+                        "name": "Турники",
+                        "url": "/ru/product/sport-i-otdyh/sport-tovary/turniki"
+                    },
+                    {
+                        "name": "+ 2 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Бассейны": {
+                "url": "/ru/product/sport-i-otdyh/bassejny",
+                "items": [
+                    {
+                        "name": "Бассейны каркасные",
+                        "url": "/ru/product/sport-i-otdyh/bassejny/karkasnye-basseiny"
+                    },
+                    {
+                        "name": "Надувные бассейны",
+                        "url": "/ru/product/sport-i-otdyh/bassejny/naduvnye-basseiny"
+                    },
+                    {
+                        "name": "Надувные матрасы",
+                        "url": "/ru/product/sport-i-otdyh/bassejny/naduvnye-matrasy"
+                    },
+                    {
+                        "name": "Тенты и подстилки для бассейнов",
+                        "url": "/ru/product/sport-i-otdyh/bassejny/tenty-i-podstilki-dlya-basseinov"
+                    }
+                ]
+            },
+            "Надувные кровати": {
+                "url": "/ru/product/sport-i-otdyh/naduvnye-krovati",
+                "items": []
+            },
+            "Фильтры, насосы, нагреватели, обработка воды": {
+                "url": "/ru/product/sport-i-otdyh/filtry-nasosy",
+                "items": []
+            },
+            "Настольные игры": {
+                "url": "/ru/product/sport-i-otdyh/nastolniye-igri",
+                "items": []
+            },
+            "Велосипеды, самокаты, роликовые коньки": {
+                "url": "/ru/product/sport-i-otdyh/velosipedi-i-samokati",
+                "items": []
+            },
+            "Теннис, бадминтон": {
+                "url": "/ru/product/sport-i-otdyh/tennis",
+                "items": [
+                    {
+                        "name": "Теннисные столы",
+                        "url": "/ru/product/sport-i-otdyh/tennis/tennisnye-stoly"
+                    },
+                    {
+                        "name": "Мячи и ракетки для настольного тенниса",
+                        "url": "/ru/product/sport-i-otdyh/tennis/myachi-i-raketki-dlya-nastolnogo-tennisa"
+                    }
+                ]
+            },
+            "Спортивная обувь": {
+                "url": "/ru/product/sport-i-otdyh/sportivnaya-obuv",
+                "items": []
+            },
+            "Спортивная одежда": {
+                "url": "/ru/product/sport-i-otdyh/sportivnye-odezhdy",
+                "items": []
+            },
+            "Йога": {
+                "url": "/ru/product/sport-i-otdyh/ioga",
+                "items": [
+                    {
+                        "name": "Ролики для йоги",
+                        "url": "/ru/product/sport-i-otdyh/ioga/roliki-dlya-iogi"
+                    }
+                ]
+            },
+            "Спортивные сумки и рюкзаки": {
+                "url": "/ru/product/sport-i-otdyh/sportivnye-sumki-i-ryukzaki",
+                "items": []
+            },
+            "Туризм": {
+                "url": "/ru/product/sport-i-otdyh/turizm",
+                "items": [
+                    {
+                        "name": "Палатки, тенты, шатры, зонты солнцезащитные",
+                        "url": "/ru/product/sport-i-otdyh/turizm/palatki-tenty-i-shatry"
+                    },
+                    {
+                        "name": "Туристические стулья, коврики, сидушки",
+                        "url": "/ru/product/sport-i-otdyh/turizm/turisticheskie-kovriki-sidushki"
+                    }
+                ]
+            }
+        }
+    },
+    "Автотовары": {
+        "url": "/ru/product/instrumenty-i-avtotovary",
+        "items": {
+            "Шины и диски": {
+                "url": "/ru/product/instrumenty-i-avtotovary/shiny-i-diski",
+                "items": [
+                    {
+                        "name": "Уход за шинами и дисками",
+                        "url": "/ru/product/instrumenty-i-avtotovary/shiny-i-diski/uhod-za-shinami-i-diskami"
+                    },
+                    {
+                        "name": "Автомобильные шины",
+                        "url": "/ru/product/instrumenty-i-avtotovary/shiny-i-diski/avtomobilnye-shiny"
+                    },
+                    {
+                        "name": "Колесные диски",
+                        "url": "/ru/product/instrumenty-i-avtotovary/shiny-i-diski/kolesnye-diski-2"
+                    }
+                ]
+            },
+            "Аккумуляторы и аксессуары": {
+                "url": "/ru/product/instrumenty-i-avtotovary/akkumulyatory",
+                "items": [
+                    {
+                        "name": "Провода прикуривания",
+                        "url": "/ru/product/instrumenty-i-avtotovary/akkumulyatory/provoda-prikurivaniya"
+                    }
+                ]
+            },
+            "Товары для авто": {
+                "url": "/ru/product/instrumenty-i-avtotovary/aksessuary-dlya-avto",
+                "items": []
+            },
+            "Аксессуары и принадлежности": {
+                "url": "/ru/product/instrumenty-i-avtotovary/aksessuri-dlya-avto",
+                "items": [
+                    {
+                        "name": "Парковочные номера (автовизитки)",
+                        "url": "/ru/product/instrumenty-i-avtotovary/aksessuri-dlya-avto/parkovochnye-nomera-avtovizitki"
+                    },
+                    {
+                        "name": "Обустройство салона",
+                        "url": "/ru/product/instrumenty-i-avtotovary/aksessuri-dlya-avto/obustroystvo-salona"
+                    },
+                    {
+                        "name": "Подставки и держатели",
+                        "url": "/ru/product/instrumenty-i-avtotovary/aksessuri-dlya-avto/podstavki-i-derjateli"
+                    },
+                    {
+                        "name": "Подушки и спинки",
+                        "url": "/ru/product/instrumenty-i-avtotovary/aksessuri-dlya-avto/podushki-i-spinki"
+                    },
+                    {
+                        "name": "Чехлы и органайзеры",
+                        "url": "/ru/product/instrumenty-i-avtotovary/aksessuri-dlya-avto/chehly-dlya-avtomobilei"
+                    },
+                    {
+                        "name": "Тюнинг и внешний декор",
+                        "url": "/ru/product/instrumenty-i-avtotovary/aksessuri-dlya-avto/tyuning-i-vneshniy-dekor"
+                    },
+                    {
+                        "name": "Сувениры автомобильные",
+                        "url": "/ru/product/instrumenty-i-avtotovary/aksessuri-dlya-avto/suveniry-avtomobilnye"
+                    },
+                    {
+                        "name": "Чехлы для автомобильных брелков",
+                        "url": "/ru/product/instrumenty-i-avtotovary/aksessuri-dlya-avto/chehly-dlya-avtomobilnyh-brelkov"
+                    },
+                    {
+                        "name": "+ 4 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Автозапчасти": {
+                "url": "/ru/product/instrumenty-i-avtotovary/avtozapchasti",
+                "items": [
+                    {
+                        "name": "Автосвет",
+                        "url": "/ru/product/instrumenty-i-avtotovary/avtozapchasti/avtosvet"
+                    },
+                    {
+                        "name": "Стеклоочистители",
+                        "url": "/ru/product/instrumenty-i-avtotovary/avtozapchasti/stekloochistiteli"
+                    },
+                    {
+                        "name": "Рулевое управление",
+                        "url": "/ru/product/instrumenty-i-avtotovary/avtozapchasti/rulevoe-upravlenie"
+                    },
+                    {
+                        "name": "Автомобильные компрессоры",
+                        "url": "/ru/product/instrumenty-i-avtotovary/avtozapchasti/avtomobilnye-kompressory"
+                    },
+                    {
+                        "name": "Система выпуска",
+                        "url": "/ru/product/instrumenty-i-avtotovary/avtozapchasti/sistema-vypuska"
+                    },
+                    {
+                        "name": "+ 1 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Масла и автохимия": {
+                "url": "/ru/product/instrumenty-i-avtotovary/masla-i-avtohimiya",
+                "items": [
+                    {
+                        "name": "Промывки и очистители",
+                        "url": "/ru/product/instrumenty-i-avtotovary/masla-i-avtohimiya/promyvki-i-ochistiteli"
+                    },
+                    {
+                        "name": "Смазки",
+                        "url": "/ru/product/instrumenty-i-avtotovary/masla-i-avtohimiya/smazki"
+                    },
+                    {
+                        "name": "Наборы автохимии",
+                        "url": "/ru/product/instrumenty-i-avtotovary/masla-i-avtohimiya/nabory-avtohimii"
+                    }
+                ]
+            },
+            "Уход за автомобилем": {
+                "url": "/ru/product/instrumenty-i-avtotovary/uhod-za-avtomobilem",
+                "items": [
+                    {
+                        "name": "Щетки ,губки,салфетки",
+                        "url": "/ru/product/instrumenty-i-avtotovary/uhod-za-avtomobilem/shchetki-gubkisalfetki"
+                    },
+                    {
+                        "name": "Ароматизаторы автомобильные",
+                        "url": "/ru/product/instrumenty-i-avtotovary/uhod-za-avtomobilem/aromatizatory-avtomobilnye"
+                    },
+                    {
+                        "name": "Чистящие средства для автомобиля",
+                        "url": "/ru/product/instrumenty-i-avtotovary/uhod-za-avtomobilem/chistyashchie-sredstva-dlya-avtomobilya"
+                    },
+                    {
+                        "name": "Портативные пылесосы",
+                        "url": "/ru/product/instrumenty-i-avtotovary/uhod-za-avtomobilem/portativnye-pylesosy"
+                    }
+                ]
+            },
+            "Электроника для авто": {
+                "url": "/ru/product/instrumenty-i-avtotovary/elektronika-dlya-avto",
+                "items": [
+                    {
+                        "name": "Автомобильные мониторы",
+                        "url": "/ru/product/instrumenty-i-avtotovary/elektronika-dlya-avto/avtomobilnye-monitory"
+                    },
+                    {
+                        "name": "Радар  -  детекторы",
+                        "url": "/ru/product/instrumenty-i-avtotovary/elektronika-dlya-avto/radar-detektory"
+                    },
+                    {
+                        "name": "Выключатели зажигания",
+                        "url": "/ru/product/instrumenty-i-avtotovary/elektronika-dlya-avto/vyklyuchateli-zajiganiya"
+                    },
+                    {
+                        "name": "Автомобильное зарядное устройство для телефона",
+                        "url": "/ru/product/instrumenty-i-avtotovary/elektronika-dlya-avto/avtomobilnoe-zaryadnoe-ustroystvo"
+                    },
+                    {
+                        "name": "Автосигнализации",
+                        "url": "/ru/product/instrumenty-i-avtotovary/elektronika-dlya-avto/avtosignalizatciya"
+                    },
+                    {
+                        "name": "+ 1 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Гараж и автосервис": {
+                "url": "/ru/product/instrumenty-i-avtotovary/garaj-i-avtoservis",
+                "items": [
+                    {
+                        "name": "Датчики для авто",
+                        "url": "/ru/product/instrumenty-i-avtotovary/garaj-i-avtoservis/datchiki-dlya-avto"
+                    },
+                    {
+                        "name": "Автомобильные видеорегистраторы",
+                        "url": "/ru/product/instrumenty-i-avtotovary/garaj-i-avtoservis/avtomobilnye-videoregistratory"
+                    },
+                    {
+                        "name": "Подъемное оборудование",
+                        "url": "/ru/product/instrumenty-i-avtotovary/garaj-i-avtoservis/podemnoe-oborudovanie"
+                    },
+                    {
+                        "name": "Диагностические оборудование",
+                        "url": "/ru/product/instrumenty-i-avtotovary/garaj-i-avtoservis/diagnosticheskie-oborudovanie"
+                    }
+                ]
+            },
+            "Автохолодильники": {
+                "url": "/ru/product/instrumenty-i-avtotovary/avtoholodilniki",
+                "items": []
+            }
+        }
+    },
+    "Товары для дома и офиса": {
+        "url": "/ru/product/dlya-doma",
+        "items": {
+            "Камеры видеонаблюдения": {
+                "url": "/ru/product/dlya-doma/videonablyudenie",
+                "items": [
+                    {
+                        "name": "Камеры видеонаблюдения",
+                        "url": "/ru/product/dlya-doma/videonablyudenie/kamery-videonablyudeniya"
+                    },
+                    {
+                        "name": "NVR видеорегистраторы",
+                        "url": "/ru/product/dlya-doma/videonablyudenie/registratory"
+                    },
+                    {
+                        "name": "Уличные камеры",
+                        "url": "/ru/product/dlya-doma/videonablyudenie/ulichnye-kamery"
+                    },
+                    {
+                        "name": "DVR видеорегистраторы",
+                        "url": "/ru/product/dlya-doma/videonablyudenie/dvr-videoregistratory"
+                    },
+                    {
+                        "name": "PTZ камеры",
+                        "url": "/ru/product/dlya-doma/videonablyudenie/ptz-kamery"
+                    },
+                    {
+                        "name": "Пульты управления",
+                        "url": "/ru/product/dlya-doma/videonablyudenie/pulty-upravleniya"
+                    },
+                    {
+                        "name": "Системы для видеоконференций",
+                        "url": "/ru/product/dlya-doma/videonablyudenie/sistemy-dlya-videokonferenciy"
+                    },
+                    {
+                        "name": "+ 3 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Безопасность": {
+                "url": "/ru/product/dlya-doma/bezopasnost",
+                "items": [
+                    {
+                        "name": "Системы контроля доступа",
+                        "url": "/ru/product/dlya-doma/bezopasnost/sistemy-kontrolya-dostupa"
+                    },
+                    {
+                        "name": "Домофоны",
+                        "url": "/ru/product/dlya-doma/bezopasnost/domofony"
+                    },
+                    {
+                        "name": "Замки",
+                        "url": "/ru/product/dlya-doma/bezopasnost/zamki"
+                    },
+                    {
+                        "name": "Датчики движения и открытия дверей",
+                        "url": "/ru/product/dlya-doma/bezopasnost/datchiki-dvizheniya-i-otkrytiya-dverei"
+                    },
+                    {
+                        "name": "Датчики дыма",
+                        "url": "/ru/product/dlya-doma/bezopasnost/datchiki-dyma"
+                    },
+                    {
+                        "name": "+ 1 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Гаджеты Xiaomi": {
+                "url": "/ru/product/dlya-doma/gadzhety-xiaomi",
+                "items": []
+            },
+            "Гаджеты для дома": {
+                "url": "/ru/product/dlya-doma/tehnika-dlya-doma",
+                "items": []
+            },
+            "Лестницы и стремянки": {
+                "url": "/ru/product/dlya-doma/lestnici-i-stremyanki",
+                "items": []
+            },
+            "Вешалки и полки для вещей": {
+                "url": "/ru/product/dlya-doma/veshalki-i-organayzeri-dlya-veshey",
+                "items": []
+            },
+            "Садовый инвентарь": {
+                "url": "/ru/product/dlya-doma/sadoviy-inventar",
+                "items": [
+                    {
+                        "name": "Топоры, пилы",
+                        "url": "/ru/product/dlya-doma/sadoviy-inventar/topori-pili"
+                    },
+                    {
+                        "name": "Сучкорезы, кусторезы, садовые ножницы",
+                        "url": "/ru/product/dlya-doma/sadoviy-inventar/suchkorezi-kustorezi-sadovie-nojnici"
+                    },
+                    {
+                        "name": "Перчатки рабочие",
+                        "url": "/ru/product/dlya-doma/sadoviy-inventar/perchatki-rabochie"
+                    },
+                    {
+                        "name": "Уход за газоном",
+                        "url": "/ru/product/dlya-doma/sadoviy-inventar/uhod-za-gazonom"
+                    }
+                ]
+            },
+            "Мойки высокого давления": {
+                "url": "/ru/product/dlya-doma/moiki-vysokogo-davleniya",
+                "items": []
+            },
+            "Фонари": {
+                "url": "/ru/product/dlya-doma/fonari",
+                "items": []
+            },
+            "Бытовая химия": {
+                "url": "/ru/product/dlya-doma/bytovaya-himiya",
+                "items": [
+                    {
+                        "name": "Гели и порошки",
+                        "url": "/ru/product/dlya-doma/bytovaya-himiya/geli-i-poroshki"
+                    },
+                    {
+                        "name": "Товары для ванной и туалета",
+                        "url": "/ru/product/dlya-doma/bytovaya-himiya/dlya-vannoi-i-tualeta"
+                    },
+                    {
+                        "name": "Средства для мытья посуды",
+                        "url": "/ru/product/dlya-doma/bytovaya-himiya/sredstva-dlya-mytya-posudy"
+                    },
+                    {
+                        "name": "Освежитель воздуха",
+                        "url": "/ru/product/dlya-doma/bytovaya-himiya/osvejitel-vozduha"
+                    }
+                ]
+            },
+            "Пледы и подушки": {
+                "url": "/ru/product/dlya-doma/pledy-i-podushki",
+                "items": []
+            },
+            "Декор и интерьер": {
+                "url": "/ru/product/dlya-doma/dekor-i-interer",
+                "items": [
+                    {
+                        "name": "Ёлочные игрушки и украшения",
+                        "url": "/ru/product/dlya-doma/dekor-i-interer/elochnye-igrushki-i-ukrasheniya"
+                    },
+                    {
+                        "name": "Подсвечники",
+                        "url": "/ru/product/dlya-doma/dekor-i-interer/podsvechniki"
+                    },
+                    {
+                        "name": "Вазы",
+                        "url": "/ru/product/dlya-doma/dekor-i-interer/vazy"
+                    },
+                    {
+                        "name": "Часы",
+                        "url": "/ru/product/dlya-doma/dekor-i-interer/chasy"
+                    },
+                    {
+                        "name": "Ароматы для дома",
+                        "url": "/ru/product/dlya-doma/dekor-i-interer/aromaty-dlya-doma"
+                    },
+                    {
+                        "name": "Коврики",
+                        "url": "/ru/product/dlya-doma/dekor-i-interer/napolnye-pokrytiya"
+                    },
+                    {
+                        "name": "+ 2 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Хозяйственные товары": {
+                "url": "/ru/product/dlya-doma/hozyaistvennye-tovary",
+                "items": [
+                    {
+                        "name": "Мусорные ведра и баки",
+                        "url": "/ru/product/dlya-doma/hozyaistvennye-tovary/musornye-vedra-i-baki"
+                    },
+                    {
+                        "name": "Диспенсеры, дозаторы",
+                        "url": "/ru/product/dlya-doma/hozyaistvennye-tovary/dispensery-dozatory"
+                    },
+                    {
+                        "name": "Мыльницы",
+                        "url": "/ru/product/dlya-doma/hozyaistvennye-tovary/mylnicy"
+                    },
+                    {
+                        "name": "Органайзеры для ванной комнаты и кухни",
+                        "url": "/ru/product/dlya-doma/hozyaistvennye-tovary/organayzery-dlya-zubnyh-shchetok"
+                    },
+                    {
+                        "name": "Щетки, совки, швабры, ершики",
+                        "url": "/ru/product/dlya-doma/hozyaistvennye-tovary/shchetki-sovki-shvabry-ershiki"
+                    },
+                    {
+                        "name": "Хозяйственные сумки",
+                        "url": "/ru/product/dlya-doma/hozyaistvennye-tovary/hozyaystvennye-sumki-2"
+                    },
+                    {
+                        "name": "+ 2 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Фототехника": {
+                "url": "/ru/product/dlya-doma/fototehnika",
+                "items": [
+                    {
+                        "name": "Кольцевые лампы",
+                        "url": "/ru/product/dlya-doma/fototehnika/kolcevye-lampy"
+                    },
+                    {
+                        "name": "Экшн-камеры",
+                        "url": "/ru/product/dlya-doma/fototehnika/ekshn-kamery"
+                    },
+                    {
+                        "name": "Фотоаппараты",
+                        "url": "/ru/product/dlya-doma/fototehnika/fotoapparaty"
+                    },
+                    {
+                        "name": "Пленка для фотоаппаратов моментальной печати",
+                        "url": "/ru/product/dlya-doma/fototehnika/plenka-dlya-fotoapparatov-momentalnoi-pechati"
+                    },
+                    {
+                        "name": "Фотоаппараты моментальной печати",
+                        "url": "/ru/product/dlya-doma/fototehnika/fotoapparaty-momentalnoi-pechati"
+                    },
+                    {
+                        "name": "Чехлы и сумки для камер",
+                        "url": "/ru/product/dlya-doma/fototehnika/chehly-i-sumki-dlya-kamer"
+                    },
+                    {
+                        "name": "Штативы для фотоаппаратов",
+                        "url": "/ru/product/dlya-doma/fototehnika/shtativy-dlya-fotoapparatov"
+                    },
+                    {
+                        "name": "+ 3 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Аккумуляторы и батарейки": {
+                "url": "/ru/product/dlya-doma/batareiki-i-akkumulyatory-dlya-audio-i-videotehniki",
+                "items": []
+            },
+            "Генераторы": {
+                "url": "/ru/product/dlya-doma/generatory",
+                "items": []
+            },
+            "Подставки для обуви": {
+                "url": "/ru/product/dlya-doma/podstavki-dlya-obuvi",
+                "items": []
+            },
+            "Портативные солнечные панели": {
+                "url": "/ru/product/dlya-doma/portativnye-solnechnye-paneli",
+                "items": []
+            },
+            "Интерактивные панели": {
+                "url": "/ru/product/dlya-doma/interaktivnye-paneli",
+                "items": []
+            },
+            "Стеллажи": {
+                "url": "/ru/product/dlya-doma/stellaji",
+                "items": []
+            },
+            "Сантехника для ванной комнаты и туалета": {
+                "url": "/ru/product/dlya-doma/santehnika-dlya-vannoy-komnaty-i-tualeta",
+                "items": []
+            },
+            "Диспенсеры и сушилки для туалета": {
+                "url": "/ru/product/dlya-doma/dispensery-i-sushilki-dlya-tualeta",
+                "items": []
+            },
+            "Органайзеры": {
+                "url": "/ru/product/dlya-doma/organaizery",
+                "items": []
+            },
+            "Умный дом": {
+                "url": "/ru/product/dlya-doma/umnyy-dom",
+                "items": [
+                    {
+                        "name": "Аксессуары для сигнализации и систем антизатопления",
+                        "url": "/ru/product/dlya-doma/umnyy-dom/aksessuary-dlya-signalizacii-i-sistem-antizatopleniya"
+                    },
+                    {
+                        "name": "Охранные системы",
+                        "url": "/ru/product/dlya-doma/umnyy-dom/ohrannye-sistemy"
+                    },
+                    {
+                        "name": "Умные розетки",
+                        "url": "/ru/product/dlya-doma/umnyy-dom/umnye-rozetki"
+                    },
+                    {
+                        "name": "Регистраторы для видеонаблюдения",
+                        "url": "/ru/product/dlya-doma/umnyy-dom/registratory-dlya-videonablyudeniya"
+                    }
+                ]
+            },
+            "Освещение и электрика": {
+                "url": "/ru/product/dlya-doma/osveshchenie",
+                "items": [
+                    {
+                        "name": "Ночники и прикроватные лампы",
+                        "url": "/ru/product/dlya-doma/osveshchenie/nochniki-i-prikrovatnye-lampy"
+                    },
+                    {
+                        "name": "Напольные и настольные светильники",
+                        "url": "/ru/product/dlya-doma/osveshchenie/napolnye-i-nastolnye-svetilniki"
+                    },
+                    {
+                        "name": "Удлинители и переходники",
+                        "url": "/ru/product/dlya-doma/osveshchenie/udliniteli-i-perehodniki"
+                    },
+                    {
+                        "name": "Комплекты и аксессуары для умного освещения",
+                        "url": "/ru/product/dlya-doma/osveshchenie/komplekty-i-aksessuary-dlya-umnogo-osveshcheniya"
+                    },
+                    {
+                        "name": "Реле и стабилизаторы напряжени",
+                        "url": "/ru/product/dlya-doma/osveshchenie/stabilizatory-napryazheniya"
+                    },
+                    {
+                        "name": "+ 1 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Товары для ремонта": {
+                "url": "/ru/product/dlya-doma/vse-dlya-remonta",
+                "items": [
+                    {
+                        "name": "Отвертки",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/otvertki"
+                    },
+                    {
+                        "name": "Дрели, шуроповерты",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/dreli-shurupoverti"
+                    },
+                    {
+                        "name": "Перфораторы, отбойные молотки",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/perforatori-otboynye-molotki"
+                    },
+                    {
+                        "name": "Инструменты для шлифовки",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/instrumenty-dlya-shlifovki"
+                    },
+                    {
+                        "name": "Инструменты для распила",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/instrumenty-dlya-raspila"
+                    },
+                    {
+                        "name": "Строительные миксеры",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/stroitelnye-miksery"
+                    },
+                    {
+                        "name": "Воздуходувы",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/vozduhoduvy"
+                    },
+                    {
+                        "name": "Строительные фены",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/stroitelnye-feny"
+                    },
+                    {
+                        "name": "Станочное оборудование",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/tochilnye-stanki"
+                    },
+                    {
+                        "name": "Сварочные аппараты",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/svarochnie-apparati"
+                    },
+                    {
+                        "name": "Воздушные компрессоры",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/vozdushnye-kompressory"
+                    },
+                    {
+                        "name": "Инструменты для покраски",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/instrumenty-dlya-pokraski"
+                    },
+                    {
+                        "name": "Пневматические инструменты",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/pnevmaticheskie-instrumenty"
+                    },
+                    {
+                        "name": "Ручные инструменты и принадлежности",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/ruchnye-instrumenty"
+                    },
+                    {
+                        "name": "Аккумуляторы и зарядные устройства",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/akkumulyatory-i-zaryadnye-ustroistva"
+                    },
+                    {
+                        "name": "Пистолеты строительные",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/pistolety-stroitelnye"
+                    },
+                    {
+                        "name": "Измерительные приборы",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/izmeritelnye-pribory"
+                    },
+                    {
+                        "name": "Штроборезы",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/shtroborezy"
+                    },
+                    {
+                        "name": "Хранение инструментов",
+                        "url": "/ru/product/dlya-doma/vse-dlya-remonta/hranenie-instrumentov"
+                    },
+                    {
+                        "name": "+ 15 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            }
+        }
+    },
+    "Посуда": {
+        "url": "/ru/product/posuda",
+        "items": {
+            "Посуда для кухни": {
+                "url": "/ru/product/posuda/posuda-dlya-prigotovleniya",
+                "items": [
+                    {
+                        "name": "Казаны",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/kazany"
+                    },
+                    {
+                        "name": "Сковороды",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/skovorody"
+                    },
+                    {
+                        "name": "Кастрюли",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/kastryuli"
+                    },
+                    {
+                        "name": "Наборы для кухни",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/nabory"
+                    },
+                    {
+                        "name": "Мантоварки",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/mantovarka"
+                    },
+                    {
+                        "name": "Формы для выпечки",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/formy-vypechki"
+                    },
+                    {
+                        "name": "Котлы",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/kotly"
+                    },
+                    {
+                        "name": "Ножи кухонные",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/razdelochniye-doski-i-terki"
+                    },
+                    {
+                        "name": "Посуда для чая и кофе",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/chay-kofe-napitki"
+                    },
+                    {
+                        "name": "Миски",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/miski"
+                    },
+                    {
+                        "name": "Сотейники",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/soteiniki"
+                    },
+                    {
+                        "name": "Стеклянные крышки",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/steklyannye-kryshki"
+                    },
+                    {
+                        "name": "Разделочные доски",
+                        "url": "/ru/product/posuda/posuda-dlya-prigotovleniya/razdelochnye-doski"
+                    },
+                    {
+                        "name": "+ 9 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Посуда для столовой": {
+                "url": "/ru/product/posuda/servirovka",
+                "items": [
+                    {
+                        "name": "Столовые приборы",
+                        "url": "/ru/product/posuda/servirovka/stolovie-pribori"
+                    },
+                    {
+                        "name": "Сервизы",
+                        "url": "/ru/product/posuda/servirovka/servizi"
+                    },
+                    {
+                        "name": "Столовая посуда",
+                        "url": "/ru/product/posuda/servirovka/stolovaya-posuda"
+                    },
+                    {
+                        "name": "Посуда для напитков",
+                        "url": "/ru/product/posuda/servirovka/posuda-dlya-napitkov"
+                    },
+                    {
+                        "name": "Аксессуары для специй",
+                        "url": "/ru/product/posuda/servirovka/aksessuari-dlya-speciy"
+                    },
+                    {
+                        "name": "Сахарницы",
+                        "url": "/ru/product/posuda/servirovka/saharnicy"
+                    },
+                    {
+                        "name": "Хлебницы",
+                        "url": "/ru/product/posuda/servirovka/hlebnicy"
+                    },
+                    {
+                        "name": "Соусники",
+                        "url": "/ru/product/posuda/servirovka/sousniki"
+                    },
+                    {
+                        "name": "+ 4 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Хранение": {
+                "url": "/ru/product/posuda/hranenie",
+                "items": [
+                    {
+                        "name": "Термопосуда",
+                        "url": "/ru/product/posuda/hranenie/termoposuda"
+                    },
+                    {
+                        "name": "Банки и емкости",
+                        "url": "/ru/product/posuda/hranenie/banki-i-emkosti"
+                    },
+                    {
+                        "name": "Пищевые контейнеры",
+                        "url": "/ru/product/posuda/hranenie/pishevie-konteyneri"
+                    },
+                    {
+                        "name": "Бутылки для воды",
+                        "url": "/ru/product/posuda/hranenie/butylki-dlya-sporta-i-puteshestvii"
+                    },
+                    {
+                        "name": "Ланч бокс",
+                        "url": "/ru/product/posuda/hranenie/lanch-boks"
+                    },
+                    {
+                        "name": "+ 1 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Кухонные принадлежности": {
+                "url": "/ru/product/posuda/kuxonniye-prinadlejnosti",
+                "items": [
+                    {
+                        "name": "Терки",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/terki"
+                    },
+                    {
+                        "name": "Аксессуары для обработки мяса",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/aksessuary-dlya-obrabotki-myasa"
+                    },
+                    {
+                        "name": "Поварские лопатки, ложки, щипцы",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/povarskie-lopatki-lojki-vilki"
+                    },
+                    {
+                        "name": "Кухонные наборы",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/kuhonnye-nabory"
+                    },
+                    {
+                        "name": "Овощечистки",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/ovoshchechistki"
+                    },
+                    {
+                        "name": "Дуршлаги",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/durshlagi"
+                    },
+                    {
+                        "name": "Сита",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/sita"
+                    },
+                    {
+                        "name": "Подставки, держатели",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/podstavki-derjateli"
+                    },
+                    {
+                        "name": "Прессы, орехоколы",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/pressy-orehokoly"
+                    },
+                    {
+                        "name": "Ступки",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/stupki"
+                    },
+                    {
+                        "name": "Мерная посуда",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/mernaya-posuda"
+                    },
+                    {
+                        "name": "Ручные соковыжималки",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/ruchnye-sokovyjimalki"
+                    },
+                    {
+                        "name": "Формы",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/formy"
+                    },
+                    {
+                        "name": "Толкушки",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/tolkushki"
+                    },
+                    {
+                        "name": "Консервные ножи и ключи",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/konservnye-noji-i-klyuchi"
+                    },
+                    {
+                        "name": "Кухонные полотенца",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/kuhonnye-polotenca"
+                    },
+                    {
+                        "name": "Овощерезки",
+                        "url": "/ru/product/posuda/kuxonniye-prinadlejnosti/ovoshcherezki-2"
+                    },
+                    {
+                        "name": "+ 13 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Сушилки для посуды": {
+                "url": "/ru/product/posuda/sushilki-dlya-posudi",
+                "items": []
+            },
+            "Фильтры и умягчители для воды": {
+                "url": "/ru/product/posuda/filtri-i-umyagchiteli-dlya-vodi",
+                "items": []
+            },
+            "Посуда для костра и гриля": {
+                "url": "/ru/product/posuda/posuda-dlya-kostra-i-grilya",
+                "items": [
+                    {
+                        "name": "Мангалы и учаги",
+                        "url": "/ru/product/posuda/posuda-dlya-kostra-i-grilya/mangali-uchagi"
+                    },
+                    {
+                        "name": "Аксессуары для грилей",
+                        "url": "/ru/product/posuda/posuda-dlya-kostra-i-grilya/aksessuary-dlya-grilei"
+                    }
+                ]
+            },
+            "Тарелки": {
+                "url": "/ru/product/posuda/tarelki",
+                "items": []
+            }
+        }
+    },
+    "Мебель": {
+        "url": "/ru/product/mebel",
+        "items": {
+            "Офисная мебель": {
+                "url": "/ru/product/mebel/ofisnaya-mebel",
+                "items": [
+                    {
+                        "name": "Офисные кресла",
+                        "url": "/ru/product/mebel/ofisnaya-mebel/ofisnye-kresla"
+                    }
+                ]
+            },
+            "Кресла": {
+                "url": "/ru/product/mebel/kreslo",
+                "items": [
+                    {
+                        "name": "Игровые кресла",
+                        "url": "/ru/product/mebel/kreslo/igrovie-kresla"
+                    },
+                    {
+                        "name": "Кресла для персонала",
+                        "url": "/ru/product/mebel/kreslo/kresla-dlya-personala"
+                    },
+                    {
+                        "name": "Кресла руководительские",
+                        "url": "/ru/product/mebel/kreslo/kresla-rukovoditelskie"
+                    },
+                    {
+                        "name": "Массажный кресло",
+                        "url": "/ru/product/mebel/kreslo/massajnyy-kreslo"
+                    }
+                ]
+            },
+            "Шкафы": {
+                "url": "/ru/product/mebel/shkafi",
+                "items": []
+            },
+            "Импортная мебель": {
+                "url": "/ru/product/mebel/importnaya-mebel",
+                "items": []
+            },
+            "Столы и Стулья": {
+                "url": "/ru/product/mebel/stoli-i-stulya",
+                "items": []
+            },
+            "Компьютерные столы": {
+                "url": "/ru/product/mebel/kompyuterniy-stoli",
+                "items": []
+            },
+            "Раскладная мебель": {
+                "url": "/ru/product/mebel/raskladnaya-mebel",
+                "items": []
+            },
+            "Импортная гостиная мебель": {
+                "url": "/ru/product/mebel/import-gostinayamebel",
+                "items": [
+                    {
+                        "name": "Детская мебель",
+                        "url": "/ru/product/mebel/import-gostinayamebel/detskaya-mebel"
+                    }
+                ]
+            }
+        }
+    },
+    "Одежда, обувь и аксессуары": {
+        "url": "/ru/product/odejda-obuv-i-aksessuari",
+        "items": {
+            "Чемоданы и дорожные сумки": {
+                "url": "/ru/product/odejda-obuv-i-aksessuari/sumki-rukzaki",
+                "items": [
+                    {
+                        "name": "Чемоданы",
+                        "url": "/ru/product/odejda-obuv-i-aksessuari/sumki-rukzaki/chemodany"
+                    }
+                ]
+            },
+            "Одежда, обувь и аксессуары для мужчин": {
+                "url": "/ru/product/odejda-obuv-i-aksessuari/dlya",
+                "items": [
+                    {
+                        "name": "Футболки",
+                        "url": "/ru/product/odejda-obuv-i-aksessuari/dlya/futbolki"
+                    },
+                    {
+                        "name": "Мужские сумки и рюкзаки",
+                        "url": "/ru/product/odejda-obuv-i-aksessuari/dlya/mujskie-sumki-i-ryukzaki"
+                    },
+                    {
+                        "name": "Мужские кроссовки",
+                        "url": "/ru/product/odejda-obuv-i-aksessuari/dlya/mujskie-krossovki"
+                    }
+                ]
+            },
+            "Одежда, обувь и аксессуары для женщин": {
+                "url": "/ru/product/odejda-obuv-i-aksessuari/dlya-jenshin",
+                "items": [
+                    {
+                        "name": "Женские футболки",
+                        "url": "/ru/product/odejda-obuv-i-aksessuari/dlya-jenshin/jenskie-futbolki"
+                    },
+                    {
+                        "name": "Женские сумки и рюкзаки",
+                        "url": "/ru/product/odejda-obuv-i-aksessuari/dlya-jenshin/jenskie-sumki-i-ryukzaki"
+                    },
+                    {
+                        "name": "Кроссовки для женщин",
+                        "url": "/ru/product/odejda-obuv-i-aksessuari/dlya-jenshin/krossovki-dlya-jenshchin"
+                    }
+                ]
+            }
+        }
+    },
+    "Канцелярские товары": {
+        "url": "/ru/product/kancelyarskie-tovary",
+        "items": {
+            "Ручки": {
+                "url": "/ru/product/kancelyarskie-tovary/ruchki",
+                "items": []
+            },
+            "Записные книжки и блокноты": {
+                "url": "/ru/product/kancelyarskie-tovary/zapisnye-knizhki-i-bloknoty",
+                "items": [
+                    {
+                        "name": "Магнитные блокноты",
+                        "url": "/ru/product/kancelyarskie-tovary/zapisnye-knizhki-i-bloknoty/magnitnye-bloknoty"
+                    },
+                    {
+                        "name": "Пухлые блокноты",
+                        "url": "/ru/product/kancelyarskie-tovary/zapisnye-knizhki-i-bloknoty/puhlye-bloknoty"
+                    }
+                ]
+            },
+            "Закладки": {
+                "url": "/ru/product/kancelyarskie-tovary/zakladki",
+                "items": []
+            },
+            "Калькуляторы": {
+                "url": "/ru/product/kancelyarskie-tovary/kalkulyatory",
+                "items": []
+            },
+            "Папки и файлы": {
+                "url": "/ru/product/kancelyarskie-tovary/papki-i-fayly",
+                "items": [
+                    {
+                        "name": "Файлы",
+                        "url": "/ru/product/kancelyarskie-tovary/papki-i-fayly/fayly"
+                    },
+                    {
+                        "name": "Скоросшиватели",
+                        "url": "/ru/product/kancelyarskie-tovary/papki-i-fayly/skorosshivateli"
+                    },
+                    {
+                        "name": "Папки",
+                        "url": "/ru/product/kancelyarskie-tovary/papki-i-fayly/papki"
+                    }
+                ]
+            },
+            "Стикеры": {
+                "url": "/ru/product/kancelyarskie-tovary/skotch-i-nakleyki",
+                "items": []
+            },
+            "Бумажная продукция": {
+                "url": "/ru/product/kancelyarskie-tovary/bumajnaya-produkciya",
+                "items": []
+            },
+            "Учебные товары": {
+                "url": "/ru/product/kancelyarskie-tovary/kanstovar",
+                "items": [
+                    {
+                        "name": "Азбука",
+                        "url": "/ru/product/kancelyarskie-tovary/kanstovar/azbuka"
+                    },
+                    {
+                        "name": "Цветная бумага",
+                        "url": "/ru/product/kancelyarskie-tovary/kanstovar/cvetnaya-bumaga"
+                    },
+                    {
+                        "name": "Линейки",
+                        "url": "/ru/product/kancelyarskie-tovary/kanstovar/lineyki"
+                    },
+                    {
+                        "name": "Тетради",
+                        "url": "/ru/product/kancelyarskie-tovary/kanstovar/tetradi-2"
+                    },
+                    {
+                        "name": "Точилки",
+                        "url": "/ru/product/kancelyarskie-tovary/kanstovar/tochilki"
+                    },
+                    {
+                        "name": "Ластики",
+                        "url": "/ru/product/kancelyarskie-tovary/kanstovar/lastiki"
+                    },
+                    {
+                        "name": "Обложки для тетрадей и учебников",
+                        "url": "/ru/product/kancelyarskie-tovary/kanstovar/oblojki-dlya-tetradey-i-uchebnikov"
+                    },
+                    {
+                        "name": "Пеналы школьные",
+                        "url": "/ru/product/kancelyarskie-tovary/kanstovar/penaly-shkolnye"
+                    },
+                    {
+                        "name": "+ 4 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Обучающие товары": {
+                "url": "/ru/product/kancelyarskie-tovary/obuchayushchie-tovary",
+                "items": [
+                    {
+                        "name": "Счетные палочки",
+                        "url": "/ru/product/kancelyarskie-tovary/obuchayushchie-tovary/schetnye-palochki"
+                    },
+                    {
+                        "name": "Прописи",
+                        "url": "/ru/product/kancelyarskie-tovary/obuchayushchie-tovary/propisi"
+                    },
+                    {
+                        "name": "Буквы и слоги",
+                        "url": "/ru/product/kancelyarskie-tovary/obuchayushchie-tovary/kartochki-s-bukvami-i-slogami"
+                    }
+                ]
+            },
+            "Маркеры и текстовыделители": {
+                "url": "/ru/product/kancelyarskie-tovary/markery",
+                "items": []
+            },
+            "Карандаши": {
+                "url": "/ru/product/kancelyarskie-tovary/karandashi",
+                "items": []
+            },
+            "Товары для рисования": {
+                "url": "/ru/product/kancelyarskie-tovary/tovary-dlya-risovaniya",
+                "items": [
+                    {
+                        "name": "Раскраски",
+                        "url": "/ru/product/kancelyarskie-tovary/tovary-dlya-risovaniya/raskraski"
+                    },
+                    {
+                        "name": "Наборы для рисования",
+                        "url": "/ru/product/kancelyarskie-tovary/tovary-dlya-risovaniya/nabory-dlya-risovaniya"
+                    },
+                    {
+                        "name": "Фломастеры",
+                        "url": "/ru/product/kancelyarskie-tovary/tovary-dlya-risovaniya/flomastery"
+                    },
+                    {
+                        "name": "Палитры",
+                        "url": "/ru/product/kancelyarskie-tovary/tovary-dlya-risovaniya/palitry"
+                    },
+                    {
+                        "name": "Краски для рисования",
+                        "url": "/ru/product/kancelyarskie-tovary/tovary-dlya-risovaniya/kraski-dlya-risovaniya"
+                    },
+                    {
+                        "name": "Кисти для рисования",
+                        "url": "/ru/product/kancelyarskie-tovary/tovary-dlya-risovaniya/kisti-dlya-risovaniya"
+                    },
+                    {
+                        "name": "Альбомы для рисования",
+                        "url": "/ru/product/kancelyarskie-tovary/tovary-dlya-risovaniya/albomy-dlya-risovaniya"
+                    },
+                    {
+                        "name": "Планшеты для рисования",
+                        "url": "/ru/product/kancelyarskie-tovary/tovary-dlya-risovaniya/planshety-dlya-risovaniya"
+                    },
+                    {
+                        "name": "Скетчбуки",
+                        "url": "/ru/product/kancelyarskie-tovary/tovary-dlya-risovaniya/sketchbuki"
+                    },
+                    {
+                        "name": "+ 5 показать еще",
+                        "url": "javascript:void(0)"
+                    }
+                ]
+            },
+            "Пластилин": {
+                "url": "/ru/product/kancelyarskie-tovary/plastilin",
+                "items": []
+            },
+            "Клей канцелярский": {
+                "url": "/ru/product/kancelyarskie-tovary/kley-kancelyarskiy",
+                "items": []
+            },
+            "Подставки для книг": {
+                "url": "/ru/product/kancelyarskie-tovary/podstavki-dlya-knig",
+                "items": []
+            },
+            "Циркули": {
+                "url": "/ru/product/kancelyarskie-tovary/cirkuli",
+                "items": []
+            },
+            "Ножницы канцелярские": {
+                "url": "/ru/product/kancelyarskie-tovary/nozhnitsy-kancelyarskie",
+                "items": []
+            },
+            "Степлеры и скобы": {
+                "url": "/ru/product/kancelyarskie-tovary/steplery-i-skoby",
+                "items": []
+            },
+            "Скрепки": {
+                "url": "/ru/product/kancelyarskie-tovary/skrepki",
+                "items": []
+            },
+            "Штрих-корректоры": {
+                "url": "/ru/product/kancelyarskie-tovary/shtrih-korrektory",
+                "items": []
+            }
+        }
+    },
+    "Услуги": {
+        "url": "/ru/product/uslugi",
+        "items": {
+            "Услуга упакуем ваш подарок": {
+                "url": "/ru/product/uslugi/gift-wrapping-service",
+                "items": []
+            },
+            "Услуги по установке кондиционера": {
+                "url": "/ru/product/uslugi/uslugi-po-ustanovke-kondicionera",
+                "items": []
+            },
+            "Услуги по установке бытовой техники": {
+                "url": "/ru/product/uslugi/uslugi-po-ustanovke-bytovoy-tehniki",
+                "items": []
+            },
+            "Компьютерные услуги": {
+                "url": "/ru/product/uslugi/kompyuternye-uslugi",
+                "items": []
+            },
+            "Автомобильные услуги": {
+                "url": "/ru/product/uslugi/avtomobilnye-uslugi",
+                "items": []
+            },
+            "Услуги по установке телевизоров": {
+                "url": "/ru/product/uslugi/uslugi-po-ustanovke-televizorov",
+                "items": []
+            },
+            "Лицензии": {
+                "url": "/ru/product/uslugi/licenzii",
+                "items": []
+            },
+            "Услуги по сборке": {
+                "url": "/ru/product/uslugi/uslugi-po-sborke",
+                "items": []
+            },
+            "Услуга по установке вентиляторов": {
+                "url": "/ru/product/uslugi/usluga-po-ustanovke-ventilyatorov",
+                "items": []
+            }
+        }
+    }
+}

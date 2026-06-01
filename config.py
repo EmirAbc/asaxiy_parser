@@ -1,0 +1,1 @@
+BASE_URL = 'https://asaxiy.uz/ru'
